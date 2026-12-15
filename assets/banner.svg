@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="Amir Downloader Bot — Telegram media downloader">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0f172a"/>
+      <stop offset="0.55" stop-color="#312e81"/>
+      <stop offset="1" stop-color="#0e7490"/>
+      <animateTransform attributeName="gradientTransform" type="rotate" from="0 .5 .5" to="360 .5 .5" dur="30s" repeatCount="indefinite"/>
+    </linearGradient>
+    <linearGradient id="shine" x1="0" y1="0" x2="1" y2="0" spreadMethod="reflect">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="0.5" stop-color="#7dd3fc"/>
+      <stop offset="1" stop-color="#ffffff"/>
+      <animate attributeName="x1" values="0;1;0" dur="7s" repeatCount="indefinite"/>
+      <animate attributeName="x2" values="1;2;1" dur="7s" repeatCount="indefinite"/>
+    </linearGradient>
+    <linearGradient id="wave1" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#38bdf8" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#38bdf8" stop-opacity="0.05"/>
+    </linearGradient>
+    <linearGradient id="wave2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#a78bfa" stop-opacity="0.30"/>
+      <stop offset="1" stop-color="#a78bfa" stop-opacity="0.05"/>
+    </linearGradient>
+    <clipPath id="typeclip">
+      <rect x="60" y="188" height="44" width="0">
+        <animate attributeName="width" values="0;860;860;0" keyTimes="0;0.55;0.92;1" dur="9s" repeatCount="indefinite"/>
+      </rect>
+    </clipPath>
+    <clipPath id="card"><rect width="1200" height="320" rx="22"/></clipPath>
+  </defs>
+
+  <g clip-path="url(#card)">
+    <rect width="1200" height="320" fill="url(#bg)"/>
+
+    <!-- floating particles -->
+    <g fill="#ffffff">
+      <circle cx="150" cy="60" r="3" opacity="0.45"><animate attributeName="cy" values="60;40;60" dur="5s" repeatCount="indefinite"/></circle>
+      <circle cx="420" cy="38" r="2" opacity="0.5"><animate attributeName="cy" values="38;62;38" dur="6s" repeatCount="indefinite"/></circle>
+      <circle cx="690" cy="70" r="3.5" opacity="0.35"><animate attributeName="cy" values="70;48;70" dur="7s" repeatCount="indefinite"/></circle>
+      <circle cx="940" cy="42" r="2.5" opacity="0.5"><animate attributeName="cy" values="42;66;42" dur="5.5s" repeatCount="indefinite"/></circle>
+      <circle cx="1090" cy="95" r="2" opacity="0.4"><animate attributeName="cy" values="95;75;95" dur="6.5s" repeatCount="indefinite"/></circle>
+    </g>
+
+    <!-- waves -->
+    <path fill="url(#wave2)" d="M0 262 Q150 222 300 262 T600 262 T900 262 T1200 262 T1500 262 T1800 262 T2100 262 T2400 262 V320 H0 Z">
+      <animateTransform attributeName="transform" type="translate" from="0 0" to="-600 0" dur="14s" repeatCount="indefinite"/>
+    </path>
+    <path fill="url(#wave1)" d="M0 276 Q150 244 300 276 T600 276 T900 276 T1200 276 T1500 276 T1800 276 T2100 276 T2400 276 V320 H0 Z">
+      <animateTransform attributeName="transform" type="translate" from="-600 0" to="0 0" dur="10s" repeatCount="indefinite"/>
+    </path>
+
+    <!-- download icon -->
+    <g transform="translate(1030 150)">
+      <circle r="70" fill="#ffffff" opacity="0.07">
+        <animate attributeName="r" values="66;76;66" dur="3.6s" repeatCount="indefinite"/>
+      </circle>
+      <circle r="52" fill="none" stroke="#7dd3fc" stroke-width="3" opacity="0.9"/>
+      <g stroke="#ffffff" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" fill="none">
+        <path d="M0 -24 V14">
+          <animate attributeName="d" values="M0 -24 V14;M0 -18 V20;M0 -24 V14" dur="1.8s" repeatCount="indefinite"/>
+        </path>
+        <path d="M-16 0 L0 16 L16 0">
+          <animateTransform attributeName="transform" type="translate" values="0 0;0 6;0 0" dur="1.8s" repeatCount="indefinite"/>
+        </path>
+        <path d="M-26 30 H26"/>
+      </g>
+    </g>
+
+    <!-- title -->
+    <text x="60" y="118" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="62" font-weight="800" fill="url(#shine)">Amir Downloader Bot</text>
+    <text x="62" y="156" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="20" font-weight="600" letter-spacing="6" fill="#a5b4fc">PRO EDITION · v11</text>
+
+    <!-- typing subtitle -->
+    <g clip-path="url(#typeclip)">
+      <text x="60" y="220" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="24" fill="#e0f2fe">Instagram · YouTube · TikTok · X · Spotify — straight into Telegram</text>
+    </g>
+    <rect y="192" width="3" height="34" rx="1.5" fill="#7dd3fc">
+      <animate attributeName="x" values="60;920;920;60" keyTimes="0;0.55;0.92;1" dur="9s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="1;0;1" dur="0.9s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+</svg>

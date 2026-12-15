@@ -1,0 +1,3 @@
+# ffmpeg: ادغام تصویر+صدا، mp3 و HLS | deno: yt-dlp برای یوتیوب یه JS runtime لازم داره (بدونش فرمت‌ها پیدا نمیشن)
+[phases.setup]
+nixPkgs = ["...", "ffmpeg", "deno"]
